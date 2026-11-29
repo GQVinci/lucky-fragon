@@ -1,1 +1,432 @@
-<!DOCTYPE html><html><head><title>Lucky Fragon</title></head><body><h1>Welcome to Lucky Fragon</h1></body></html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>史上最大の超絶大祭典!! LUCKY DRAGON 金運龍スロット</title>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#fff6a8;--g2:#ffd23f;--g3:#b8780a;--br:#4a1d00;--rd:#d90429;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;font-weight:900;color:#fff;background:#12003a;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-3;background:radial-gradient(circle at 20% 15%,#ff3d81 0,transparent 35%),radial-gradient(circle at 85% 20%,#3db8ff 0,transparent 35%),radial-gradient(circle at 50% 60%,#8a2be2 0,transparent 55%),radial-gradient(circle at 15% 90%,#ff9f1c 0,transparent 30%),radial-gradient(circle at 90% 85%,#00e5a8 0,transparent 30%),#12003a}
+.rays{position:fixed;left:50%;top:28%;width:240vmax;height:240vmax;margin:-120vmax;z-index:-2;opacity:.5;background:repeating-conic-gradient(#fff8 0 4deg,transparent 4deg 14deg);animation:rot 80s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.twk{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.twk i{position:absolute;font-style:normal;animation:tw 1.6s infinite alternate}
+@keyframes tw{from{opacity:.15;transform:scale(.5) rotate(0)}to{opacity:1;transform:scale(1.3) rotate(40deg)}}
+.stage{position:relative;max-width:760px;margin:0 auto;padding:10px 10px 30px}
+.gold{background:linear-gradient(#fffbd0 0,#ffe45e 35%,#ffb400 55%,#fff0a0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:5px var(--br);paint-order:stroke fill;filter:drop-shadow(0 4px 0 #2a0d00) drop-shadow(0 0 10px #ffcf33)}
+.rb{background:linear-gradient(90deg,#ff2d6f,#ffb300,#ffee00,#00e676,#00b0ff,#b04dff,#ff2d6f);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:6px #fff;paint-order:stroke fill;animation:fl 3s linear infinite;filter:drop-shadow(0 4px 0 #6a1b9a) drop-shadow(0 0 12px #fff)}
+@keyframes fl{to{background-position:300% 0}}
+.dg{font-family:"Dela Gothic One","Zen Maru Gothic",Impact,sans-serif;font-weight:400}
+.plate{background:linear-gradient(#fff3a8,#ffcf33 50%,#c88a0a);border:3px solid #fff8c4;outline:3px solid #6b3f00;border-radius:10px;color:#5a0000;box-shadow:0 0 14px #ffd23f}
+.red{background:linear-gradient(#ff4d6d,#c1121f 55%,#7a0010);border:3px solid #ffe27a;outline:3px solid #5a0000;color:#fff;text-shadow:0 2px 0 #000;box-shadow:0 0 14px #ff4d6d}
+.crown{display:block;text-align:center;font-size:54px;line-height:1;margin-bottom:-12px;filter:drop-shadow(0 0 12px #ffd23f);animation:bob 2.4s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.burst{width:92px;height:92px;flex:none;display:grid;place-items:center;text-align:center;font-size:15px;line-height:1.1;color:#fff;background:radial-gradient(circle,#ff3d81,#d90429);clip-path:polygon(50% 0,60% 18%,80% 8%,80% 30%,100% 35%,86% 52%,100% 70%,78% 74%,80% 95%,60% 84%,50% 100%,40% 84%,20% 95%,22% 74%,0 70%,14% 52%,0 35%,20% 30%,20% 8%,40% 18%);text-shadow:0 2px 0 #000;animation:pulse 1s infinite alternate}
+@keyframes pulse{to{transform:scale(1.1) rotate(5deg)}}
+.vip{width:130px;flex:none;text-align:center;padding:4px 4px 6px;font-size:12px;position:relative}
+.vip b{display:block;font-size:30px;line-height:1}
+h1{margin:0;text-align:center;line-height:1.05}
+h1 .a{display:block;font-size:clamp(26px,7vw,46px)}
+h1 .b{display:block;font-size:clamp(46px,13vw,92px)}
+.sub{margin:6px auto 0;max-width:94%;text-align:center;padding:4px 10px;font-size:clamp(13px,3.6vw,20px);border-radius:6px}
+.eng{text-align:center;font-size:clamp(20px,6vw,34px);margin-top:4px}
+.mid{position:relative;margin-top:16px}
+.checks{display:grid;gap:6px;margin:0 0 12px}
+.checks .plate{padding:5px 10px;font-size:14px}
+@media(min-width:700px){.checks{position:absolute;left:-6px;top:30px;width:150px;z-index:3}}
+.deco{position:absolute;font-size:clamp(56px,16vw,120px);z-index:4;filter:drop-shadow(0 0 14px gold);animation:bob 3s infinite;pointer-events:none;line-height:1}
+.deco small{position:absolute;left:50%;top:-34%;transform:translateX(-50%);font-size:.4em}
+.love{position:absolute;z-index:5;font-size:17px;color:#fff;text-shadow:0 0 6px #ff3d81,0 0 12px #ff3d81,0 2px 0 #7a003c;transform:rotate(-8deg)}
+.machine{position:relative;z-index:2;margin:0 auto;max-width:520px;padding:14px;border-radius:28px;background:linear-gradient(145deg,#fff6a8,#d49a10 40%,#fff0a0 60%,#a8730b);border:4px solid #fff;outline:4px solid #6b3f00;box-shadow:0 0 50px 8px #ffd23f,0 0 100px #ff3d81}
+.wing{position:absolute;top:8%;width:30%;height:44%;background:repeating-linear-gradient(100deg,#fff6a8 0 6px,#ffb400 6px 12px);filter:drop-shadow(0 0 8px #fff);z-index:-1}
+.wing.l{left:-24%;clip-path:polygon(100% 40%,70% 0,50% 18%,30% 8%,22% 34%,0 40%,20% 60%,10% 85%,45% 78%,70% 100%,100% 70%)}
+.wing.r{right:-24%;transform:scaleX(-1);clip-path:polygon(100% 40%,70% 0,50% 18%,30% 8%,22% 34%,0 40%,20% 60%,10% 85%,45% 78%,70% 100%,100% 70%)}
+.lamps{display:flex;justify-content:space-between;padding:0 4px 8px}
+.lamps i{width:13px;height:13px;border-radius:50%;background:#ff3d81;box-shadow:0 0 10px #ff3d81;animation:bl 1s infinite}
+.lamps i:nth-child(even){background:#3db8ff;box-shadow:0 0 10px #3db8ff;animation-delay:.5s}
+@keyframes bl{50%{opacity:.2}}
+.jp{text-align:center;background:#12002b;border:3px solid var(--g2);border-radius:12px;padding:4px;margin-bottom:10px;box-shadow:inset 0 0 14px #ff3d81}
+.jp small{display:block;font-size:12px;color:var(--g2)}
+.jp b{font-size:clamp(24px,7vw,40px)}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;border-radius:14px;background:#12002b;border:4px solid #6b3f00;position:relative}
+.reel{height:min(52vw,280px);overflow:hidden;border-radius:10px;background:linear-gradient(#dfe3f5,#fff 30%,#fff 70%,#dfe3f5);display:grid;grid-template-rows:repeat(3,1fr);place-items:center;font-size:clamp(40px,12vw,80px);box-shadow:inset 0 0 14px #0006}
+.reel div{line-height:1}
+.reel.go div{filter:blur(2px);animation:sh .08s infinite}
+@keyframes sh{50%{transform:translateY(5px)}}
+.reel.win div:nth-child(2){animation:pop .4s infinite alternate;filter:drop-shadow(0 0 12px #ff3d81)}
+@keyframes pop{to{transform:scale(1.3)}}
+.line{position:absolute;left:4px;right:4px;top:50%;height:4px;margin-top:-2px;background:red;box-shadow:0 0 8px red;opacity:.7;pointer-events:none}
+.msg{min-height:34px;margin:10px 0 4px;text-align:center;font-size:clamp(17px,5vw,26px);color:#5a0000}
+.hud{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.box{background:#12002b;border:3px solid var(--g2);border-radius:12px;padding:5px;text-align:center}
+.box small{display:block;font-size:11px;color:var(--g2)}
+.box b{font-size:22px}
+.bets{display:flex;gap:6px;justify-content:center;margin:10px 0}
+button{font:inherit;cursor:pointer}
+.bets button,.tools button{border:3px solid #6b3f00;border-radius:10px;background:#fff3b0;color:#5a0000;padding:5px 10px}
+.bets button.on{background:var(--rd);color:#fff;border-color:#fff3b0;box-shadow:0 0 12px var(--rd)}
+.join{display:block;width:100%;font-size:clamp(24px,7.5vw,38px);padding:10px;border-radius:999px;animation:pulse2 1s infinite alternate}
+@keyframes pulse2{to{transform:scale(1.03);box-shadow:0 0 30px #ffd23f}}
+.join:active{transform:translateY(3px)}
+.join:disabled{filter:grayscale(.7);animation:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.gauge{margin-top:10px;font-size:12px;color:#5a0000}
+.gauge i{display:block;height:16px;border-radius:99px;background:#12002b;border:2px solid var(--g2);overflow:hidden}
+.gauge b{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff3d81,#ffd23f,#3dff9a);transition:width .4s}
+.stickers{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:18px}
+.st{text-align:center;padding:6px 12px;font-size:clamp(14px,4vw,20px)}
+.st b{display:block;font-size:clamp(28px,9vw,52px);line-height:1}
+.hundred{font-size:clamp(34px,11vw,72px);text-align:center;margin-top:10px;line-height:1}
+.mascots{display:flex;justify-content:space-between;align-items:flex-end;margin-top:8px}
+.mc{display:flex;gap:6px;align-items:center;max-width:48%}
+.mc .e{font-size:clamp(46px,12vw,76px);animation:bob 2s infinite;filter:drop-shadow(0 0 10px #fff)}
+.bub{background:#fff;color:#5a0000;border-radius:14px;padding:6px 10px;font-size:13px}
+.nav{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:16px}
+.nav button{aspect-ratio:1;border-radius:50%;border:3px solid #fff3b0;outline:3px solid #6b3f00;background:radial-gradient(circle,#3a1c7a,#12002b);color:#ffe27a;font-size:11px;line-height:1.1;padding:2px;box-shadow:0 0 12px #ffd23f}
+.nav button span{display:block;font-size:clamp(20px,6vw,32px)}
+.seals{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.seals div{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.2;color:#5a0000;background:radial-gradient(circle,#fff6b0,#e0a912 70%);border:4px solid #fff3b0;box-shadow:0 0 14px gold}
+.modal{position:fixed;inset:0;z-index:100;background:#000a;display:none;place-items:center;padding:16px}
+.modal.on{display:grid}
+.card{width:min(420px,100%);padding:16px;border-radius:18px;background:linear-gradient(#3a1c7a,#12002b);border:4px solid var(--g2);box-shadow:0 0 40px #ffd23f}
+.card h3{margin:0 0 8px;font-size:22px;text-align:center}
+.card ul{list-style:none;margin:0 0 12px;padding:0}
+.card li{padding:5px 0;border-bottom:1px dashed #ffd23f55;display:flex;justify-content:space-between;gap:8px}
+.card button{width:100%;padding:8px;border-radius:10px;margin-top:4px}
+.coin{position:fixed;top:-60px;z-index:50;font-size:30px;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
+.flash{animation:fs .6s}
+@keyframes fs{0%{box-shadow:0 0 200px 60px #fff}}
+button:focus-visible{outline:3px solid #3db8ff;outline-offset:2px}
+.bg{animation:hue 14s linear infinite}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+.hue{animation:hue 4s linear infinite}
+.plate,.red{position:relative;overflow:hidden}
+.plate::after,.red::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#fffd,transparent);transform:skewX(-20deg);animation:sheen 2.4s infinite;pointer-events:none}
+@keyframes sheen{to{left:130%}}
+h1 .b{animation:fl 2s linear infinite,tp 1.2s ease-in-out infinite alternate}
+@keyframes tp{to{transform:scale(1.06)}}
+.jp{animation:mg2 1.2s ease-in-out infinite alternate}
+@keyframes mg2{to{box-shadow:inset 0 0 14px #ff3d81,0 0 30px 6px #3db8ff}}
+.halo{position:absolute;left:50%;top:40px;width:min(900px,180vw);aspect-ratio:1;margin-left:calc(min(900px,180vw)/-2);background:repeating-conic-gradient(#fffa 0 5deg,transparent 5deg 15deg);border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000,transparent 65%);mask-image:radial-gradient(circle,#000,transparent 65%);animation:rot 22s linear infinite;z-index:-1;pointer-events:none}
+.glit{position:fixed;inset:0;z-index:60;pointer-events:none;mix-blend-mode:screen;opacity:.6;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 70% 60%,#fff,transparent),radial-gradient(3px 3px at 40% 80%,#ffe27a,transparent),radial-gradient(2px 2px at 85% 15%,#9ff,transparent),radial-gradient(2px 2px at 10% 70%,#f9f,transparent);background-size:180px 180px,240px 240px,200px 200px,260px 260px,150px 150px;animation:gl 7s linear infinite}
+@keyframes gl{to{background-position:180px 360px,-240px 480px,200px 400px,-260px 520px,150px 300px}}
+.fx{position:absolute;z-index:6;pointer-events:none;font-size:clamp(30px,8vw,64px);filter:drop-shadow(0 0 10px #fff) drop-shadow(0 0 16px gold);animation:fly var(--d,3s) ease-in-out infinite}
+.fx.r{animation:rot var(--d,6s) linear infinite}
+@keyframes fly{50%{transform:translate(12px,-18px) rotate(15deg) scale(1.15)}}
+.tk{overflow:hidden;white-space:nowrap;margin:6px -4px;padding:4px 0;font-size:15px}
+.tk span{display:inline-block;padding-left:100%;animation:mq 11s linear infinite}
+.tk.b2 span{animation-duration:16s;animation-direction:reverse}
+@keyframes mq{to{transform:translateX(-100%)}}
+.toasts{position:fixed;left:8px;bottom:8px;z-index:90;display:grid;gap:6px;pointer-events:none}
+.toasts div{padding:6px 10px;border-radius:10px;font-size:12px;animation:ti .4s,tout .4s 3.3s forwards}
+@keyframes ti{from{transform:translateX(-120%)}}
+@keyframes tout{to{opacity:0;transform:translateX(-120%)}}
+.tr{position:fixed;z-index:70;pointer-events:none;font-size:18px;transform:translate(-50%,-50%);animation:trl .8s forwards}
+@keyframes trl{to{opacity:0;transform:translate(-50%,-150%) scale(.4) rotate(120deg)}}
+.rays{opacity:.55;animation-duration:45s;background:repeating-conic-gradient(#ff2d6f 0 8deg,#ffb300 8deg 16deg,#ffee00 16deg 24deg,#00e676 24deg 32deg,#00b0ff 32deg 40deg,#b04dff 40deg 48deg);-webkit-mask-image:radial-gradient(circle,#000 0,#000 30%,transparent 62%);mask-image:radial-gradient(circle,#000 0,#000 30%,transparent 62%)}
+.rays2{position:fixed;left:50%;top:28%;width:240vmax;height:240vmax;margin:-120vmax;z-index:-2;opacity:.45;mix-blend-mode:screen;pointer-events:none;background:repeating-conic-gradient(#fff 0 2deg,transparent 2deg 11deg);-webkit-mask-image:radial-gradient(circle,#000,transparent 55%);mask-image:radial-gradient(circle,#000,transparent 55%);animation:rot 50s linear infinite reverse}
+.blob{position:fixed;width:75vmax;height:75vmax;border-radius:50%;filter:blur(30px);opacity:.7;z-index:-2;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(28vw,18vh) scale(1.3)}}
+.lattice{position:fixed;inset:0;z-index:-1;pointer-events:none;mix-blend-mode:screen;opacity:.8;background-image:repeating-linear-gradient(45deg,#ffd23f44 0 2px,transparent 2px 30px),repeating-linear-gradient(-45deg,#ffd23f44 0 2px,transparent 2px 30px);animation:lat 12s linear infinite}
+@keyframes lat{to{background-position:60px 60px,-60px 60px}}
+.giant{position:fixed;font-size:44vmin;line-height:1;opacity:.3;filter:drop-shadow(0 0 30px gold) drop-shadow(0 0 60px #ff3d81);z-index:-1;pointer-events:none;animation:gfl 9s ease-in-out infinite alternate}
+@keyframes gfl{to{transform:translateY(-6vh) rotate(8deg) scale(1.1)}}
+.skyline{position:fixed;left:0;right:0;bottom:-2vh;z-index:-1;font-size:20vmin;line-height:1;white-space:nowrap;text-align:center;overflow:hidden;opacity:.6;filter:drop-shadow(0 0 20px #ff3d81) drop-shadow(0 0 40px gold);pointer-events:none}
+#fw{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.rays{filter:saturate(1.8) brightness(1.2);opacity:.7}
+.blob{filter:blur(24px) saturate(1.9);opacity:.85}
+.rings{position:fixed;left:50%;top:40%;width:150vmax;height:150vmax;margin:-75vmax;z-index:-2;border-radius:50%;pointer-events:none;opacity:.55;mix-blend-mode:screen;background:repeating-radial-gradient(circle,#ff2d6f 0 3vmax,#ffee00 3vmax 6vmax,#00e676 6vmax 9vmax,#00b0ff 9vmax 12vmax,#b04dff 12vmax 15vmax);-webkit-mask-image:radial-gradient(circle,#000 20%,transparent 62%);mask-image:radial-gradient(circle,#000 20%,transparent 62%);animation:rg 8s ease-in-out infinite alternate}
+@keyframes rg{to{transform:scale(1.18) rotate(25deg)}}
+.waves{position:fixed;inset:-20vh 0;z-index:-2;opacity:.4;mix-blend-mode:overlay;pointer-events:none;background:repeating-linear-gradient(90deg,#ff2d6f 0 40px,#ffee00 40px 80px,#00e676 80px 120px,#00b0ff 120px 160px,#b04dff 160px 200px);animation:wv 6s linear infinite}
+@keyframes wv{to{background-position:200px 0}}
+.wall{position:fixed;inset:-50%;z-index:-2;font-size:9vmin;line-height:1.5;letter-spacing:.5em;word-break:break-all;opacity:.3;pointer-events:none;transform:rotate(-12deg);animation:wl 12s ease-in-out infinite alternate}
+@keyframes wl{to{transform:rotate(-12deg) translate(-12vmin,12vmin)}}
+.giant.sp{animation:rot 30s linear infinite}
+.bk{position:fixed;border-radius:50%;z-index:-1;pointer-events:none;mix-blend-mode:screen;filter:blur(2px);animation:bkf var(--d,10s) ease-in-out infinite alternate}
+@keyframes bkf{to{transform:translate(8vw,-14vh) scale(1.5)}}
+.wall2{position:fixed;inset:-50%;z-index:-2;font-size:7vmin;line-height:1.6;letter-spacing:.3em;word-break:break-all;opacity:.32;pointer-events:none;color:#fff;text-shadow:0 0 12px #ff3d81,0 0 24px #00b0ff;transform:rotate(9deg);animation:wl2 14s ease-in-out infinite alternate}
+@keyframes wl2{to{transform:rotate(9deg) translate(10vmin,-10vmin)}}
+.kj{position:fixed;font-family:"Dela Gothic One","Zen Maru Gothic",serif;font-size:55vmin;line-height:1;color:transparent;-webkit-text-stroke:4px #ffe27a;opacity:.5;filter:drop-shadow(0 0 20px #ff3d81) drop-shadow(0 0 40px #00b0ff);z-index:-1;pointer-events:none;animation:gfl 10s ease-in-out infinite alternate}
+.kj.f{color:#ffd23f33}
+.kr{position:fixed;top:-120vh;writing-mode:vertical-rl;font-family:"Zen Maru Gothic",sans-serif;z-index:-1;opacity:.7;pointer-events:none;text-shadow:0 0 8px currentColor,0 0 16px currentColor;animation:krf var(--d,9s) linear infinite}
+@keyframes krf{to{transform:translateY(240vh)}}
+.vt{position:absolute;z-index:3;writing-mode:vertical-rl;padding:10px 6px;font-size:16px;letter-spacing:.2em;white-space:nowrap}
+@media(max-width:860px){.vt{display:none}}
+.star{position:absolute;z-index:7;pointer-events:none;background:radial-gradient(circle,#fff 0,#fff 14%,#fffa 32%,#ffe27a66 52%,transparent 62%);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:twk2 1.8s ease-in-out infinite alternate}
+@keyframes twk2{from{transform:scale(.4) rotate(0);opacity:.35}to{transform:scale(1.25) rotate(45deg);opacity:1}}
+.plate::after,.red::after{animation-duration:1.7s;background:linear-gradient(100deg,transparent,#fff,transparent)}
+.machine{background-size:300% 300%;animation:mshine 5s ease-in-out infinite alternate}
+@keyframes mshine{to{background-position:100% 100%}}
+.reel{position:relative}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,#fffb 45%,transparent 60%);background-size:250% 100%;animation:gls 3s linear infinite;pointer-events:none}
+@keyframes gls{from{background-position:150% 0}to{background-position:-100% 0}}
+.gold{filter:drop-shadow(0 4px 0 #2a0d00) drop-shadow(0 0 16px #ffe27a) drop-shadow(0 0 34px #ff9f1c)}
+.rb{filter:drop-shadow(0 4px 0 #6a1b9a) drop-shadow(0 0 20px #fff) drop-shadow(0 0 40px #ff3d81)}
+.deco,.fx{filter:drop-shadow(0 0 8px #fff) drop-shadow(0 0 22px #ffd23f) brightness(1.15) saturate(1.3)}
+.coin{filter:drop-shadow(0 0 8px #fff) drop-shadow(0 0 14px gold)}
+.tr{font-size:38px}
+h1 .a{font-size:clamp(34px,10vw,72px)}
+h1 .b{font-size:clamp(60px,18vw,132px)}
+.fx.k{font-size:clamp(60px,16vw,140px)}
+.giant{opacity:.5}
+.kj{opacity:.7}
+.wall,.wall2{opacity:.5}
+.rings{opacity:.85}
+.waves{opacity:.65}
+.glit{opacity:.9}
+.machine{animation:mshine 5s ease-in-out infinite alternate,msh 4s linear infinite}
+.rays,.rays2,.rings,.waves,.wall,.wall2,.giant,.kj,.blob,.bk,.lattice,.glit,.halo,.skyline{animation-timing-function:steps(40)!important}
+.bg{animation-timing-function:steps(28)!important}
+.fx,.deco,.crown,.mc .e,.burst,.vip,.join,.wipe,.shock,.ssr,.ssrt,.jp,.machine,.plate::after,.red::after,.reel::after{animation-timing-function:steps(7)!important}
+.twk i,.star{animation-timing-function:steps(4)!important}
+.kr{animation-timing-function:steps(30)!important}
+.coin{animation-timing-function:steps(14)!important}
+.tr{animation-timing-function:steps(5)!important}
+.tk span{animation-timing-function:steps(70)!important}
+.lamps i{animation-timing-function:steps(1)!important}
+@keyframes gj{0%,100%{transform:translate(0,0)}20%{transform:translate(-3px,2px) skewX(2deg)}40%{transform:translate(4px,-2px)}60%{transform:translate(-2px,-3px) skewX(-3deg)}80%{transform:translate(3px,3px)}}
+@keyframes rgbs{0%,100%{filter:drop-shadow(4px 0 0 #f05) drop-shadow(-4px 0 0 #0ef) drop-shadow(0 0 20px #fff)}30%{filter:drop-shadow(-7px 2px 0 #f05) drop-shadow(7px -2px 0 #0ef) drop-shadow(0 0 20px #fff)}60%{filter:drop-shadow(3px -4px 0 #f05) drop-shadow(-3px 4px 0 #0ef) drop-shadow(0 0 20px #fff)}}
+h1 .b{animation:fl 2s steps(40) infinite,tp 1.2s steps(4) infinite alternate,rgbs 1.4s steps(1) infinite}
+h1 .a{animation:gj 1.3s steps(1) infinite}
+.st,.sub,.eng,.vt{animation:gj 1.3s steps(1) infinite}
+.hundred{animation:fl 3s steps(30) infinite,gj 1.1s steps(1) infinite}
+.tear{position:fixed;left:0;right:0;height:9vh;top:-10vh;z-index:58;pointer-events:none;-webkit-backdrop-filter:hue-rotate(120deg) saturate(2.5) contrast(1.3);backdrop-filter:hue-rotate(120deg) saturate(2.5) contrast(1.3);animation:tr2 2.4s steps(14) infinite}
+@keyframes tr2{to{transform:translateY(120vh)}}
+.scan{position:fixed;inset:0;z-index:57;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 2px,#00000033 2px 3px);animation:scn 1s steps(4) infinite}
+@keyframes scn{to{background-position:0 12px}}
+.lion{position:fixed;right:10px;bottom:70px;z-index:80;width:96px;height:96px;border-radius:50%;border:4px solid #fff3b0;outline:3px solid #6b3f00;background:radial-gradient(circle,#ffe27a,#ff8c00);font-size:52px;line-height:1;box-shadow:0 0 24px #ffd23f,0 0 48px #ff3d81;animation:bob 2s infinite;cursor:pointer;padding:0}
+.lion small{display:block;font-size:11px;color:#5a0000;font-family:"Dela Gothic One",sans-serif}
+.lion:active{transform:scale(.88)}
+.wheel{position:relative;width:min(300px,72vw);aspect-ratio:1;margin:8px auto 14px;border-radius:50%;border:6px solid var(--g2);box-shadow:0 0 30px #ffd23f;background:conic-gradient(#ff2d6f 0 45deg,#ffee00 45deg 90deg,#00e676 90deg 135deg,#00b0ff 135deg 180deg,#b04dff 180deg 225deg,#ff8c00 225deg 270deg,#ff6ec7 270deg 315deg,#00e5ff 315deg 360deg);transition:transform 4s cubic-bezier(.1,.7,.1,1)}
+.wheel span{position:absolute;left:50%;top:50%;width:0;height:0;font-size:15px;color:#2a0d00;text-shadow:0 1px 0 #fff}
+.wheel span b{position:absolute;left:-40px;top:calc(min(300px,72vw)*-.38);width:80px;text-align:center}
+.ptr{text-align:center;font-size:34px;margin-bottom:-26px;position:relative;z-index:2;text-shadow:0 0 10px #fff}
+.aura{position:fixed;inset:0;z-index:55;pointer-events:none;box-shadow:inset 0 0 140px 50px #ff2d6f;animation:hue 4s linear infinite}
+.wipe{position:fixed;top:0;bottom:0;left:0;width:60vw;z-index:56;pointer-events:none;mix-blend-mode:screen;opacity:.55;background:linear-gradient(90deg,transparent,#ff2d6f,#ffee00,#00e676,#00b0ff,#b04dff,transparent);transform:translateX(-100%)}
+.wipe.go{animation:wp 1.8s ease-in-out}
+@keyframes wp{to{transform:translateX(170vw)}}
+.shock{position:fixed;z-index:110;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;border:6px solid #fff;pointer-events:none;box-shadow:0 0 40px 10px #ff3d81,inset 0 0 40px 10px #00b0ff;animation:shk 1.3s ease-out forwards}
+@keyframes shk{from{transform:scale(.2);opacity:1}to{transform:scale(22);opacity:0}}
+.ssr{position:fixed;inset:0;z-index:120;display:none;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;background:radial-gradient(circle,#ff2d6fdd,#b04dffdd 40%,#00b0ffbb 70%,#12003add)}
+.ssr.on{display:flex;animation:ssrin .5s ease-out,ssrout .6s 2.6s forwards}
+@keyframes ssrin{from{transform:scale(.2);opacity:0}}
+@keyframes ssrout{to{opacity:0;transform:scale(1.4)}}
+.ssrt{font-size:clamp(70px,22vw,200px);line-height:1;text-align:center}
+.ssrs{font-size:clamp(30px,9vw,70px);margin-top:10px;text-align:center}
+.gg{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:10px 0;max-height:46vh;overflow:auto}
+.gg div{font-size:15px;text-align:center;border-radius:6px;background:#ffffff18;padding:3px 0}
+.gg div.w{background:linear-gradient(#fff3a8,#ffcf33)}
+.gg div.s{background:linear-gradient(#ff4d6d,#ffcf33);box-shadow:0 0 10px gold}
+@keyframes msh{0%,100%{box-shadow:0 0 60px 14px #ff2d6f,0 0 120px 30px #ffd23f}25%{box-shadow:0 0 60px 14px #ffee00,0 0 120px 30px #00e676}50%{box-shadow:0 0 60px 14px #00b0ff,0 0 120px 30px #b04dff}75%{box-shadow:0 0 60px 14px #b04dff,0 0 120px 30px #ff2d6f}}
+.fx.k{font-family:"Dela Gothic One","Zen Maru Gothic",serif;font-weight:400;font-size:clamp(40px,11vw,92px);color:transparent;-webkit-text-stroke:3px #5a1a00;background:linear-gradient(#fffbd0,#ffcf33 55%,#ff8c00);-webkit-background-clip:text;background-clip:text}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="rays"></div><div class="twk" id="twk"></div>
+<div class="blob" style="left:-20vmax;top:-10vmax;background:radial-gradient(circle,#ff2d6f,transparent 65%)"></div>
+<div class="blob" style="right:-25vmax;top:10vmax;background:radial-gradient(circle,#00b0ff,transparent 65%);animation-delay:-6s"></div>
+<div class="blob" style="left:5vmax;bottom:-30vmax;background:radial-gradient(circle,#ffee00,transparent 65%);animation-delay:-12s"></div>
+<div class="rays2"></div><div class="lattice"></div>
+<div class="giant" style="left:-10vmin;top:6vh">🦁</div><div class="giant" style="right:-10vmin;top:30vh;animation-delay:-4s">🐯</div><div class="giant" style="left:20vw;bottom:8vh;animation-delay:-2s">🐉</div><div class="giant" style="right:10vw;top:-6vh;animation-delay:-6s;font-size:30vmin">👑</div><div class="giant" style="left:-4vmin;top:55vh;animation-delay:-3s;font-size:28vmin">💎</div>
+<canvas id="fw"></canvas>
+<div class="skyline">🏰🗼🏯🏰🗽🏯🏰🗼</div>
+<div class="waves"></div><div class="rings"></div><div class="wall" id="wall"></div>
+<div class="wall2" id="wall2"></div>
+<div class="kj" style="left:-6vmin;top:-8vh">龍</div><div class="kj f" style="right:-4vmin;top:6vh;animation-delay:-3s">金</div><div class="kj" style="left:30vw;top:30vh;animation-delay:-5s;font-size:45vmin">運</div><div class="kj f" style="left:-6vmin;bottom:-8vh;animation-delay:-7s">福</div><div class="kj" style="right:-6vmin;bottom:-10vh;animation-delay:-2s">神</div>
+<div class="giant sp" style="left:50%;top:-10vh;margin-left:-30vmin;font-size:60vmin;opacity:.4">🌏</div><div class="giant" style="right:-6vmin;bottom:-4vh;animation-delay:-5s;font-size:36vmin">🏆</div><div class="giant" style="left:-6vmin;bottom:30vh;animation-delay:-7s;font-size:32vmin">🎰</div><div class="giant" style="right:30vw;top:40vh;animation-delay:-1s;font-size:30vmin">🧧</div>
+<div class="tear"></div><div class="scan"></div>
+<div class="aura"></div><div class="wipe" id="wipe"></div>
+<div class="glit"></div>
+<div class="stage">
+  <div class="halo"></div>
+  <div class="tk red b2"><span>金運龍 ★ 大当たり ★ 超絶大祭典 ★ 史上最大 ★ 最強伝説 ★ 世界一 ★ 無料 ★ 福 運 勝 財 富 夢 神 ★ 降臨 ★ 百連 ★ 幸運 ★ 吉祥 ★ 超特大 ★</span></div>
+  <div class="vt plate dg" style="left:-44px;top:420px">史上最大の超絶大祭典!!</div><div class="vt red dg" style="right:-44px;top:420px">全世界同時開催!! 百連無料!!</div><div class="vt red dg" style="left:-44px;top:1000px">金運龍 大当たり 神イベント</div><div class="vt plate dg" style="right:-44px;top:1000px">今すぐ参加!! 世界No.1</div>
+  <span class="fx k" style="left:2%;top:300px;--d:2.6s">福</span><span class="fx k" style="right:2%;top:330px;--d:3.1s">運</span><span class="fx k r" style="left:4%;top:24%;--d:9s">龍</span><span class="fx k" style="right:3%;top:27%;--d:2.8s">金</span><span class="fx k" style="left:1%;top:44%;--d:3.4s">祭</span><span class="fx k r" style="right:2%;top:48%;--d:8s">神</span><span class="fx k" style="left:3%;top:58%;--d:2.4s">勝</span><span class="fx k" style="right:3%;top:60%;--d:3s">富</span><span class="fx k" style="left:1%;top:72%;--d:3.2s">夢</span><span class="fx k r" style="right:1%;top:75%;--d:7s">財</span><span class="fx k" style="left:40%;top:8%;--d:2.7s">大</span><span class="fx k" style="left:3%;top:88%;--d:3.5s">百</span><span class="fx k" style="right:3%;top:90%;--d:2.5s">幸</span>
+  <div class="tk plate"><span>⭐⭐⭐ 全員に100連無料プレゼント!! ⭐ SSR確定!! ⭐ 天井なし!! ⭐ 今だけ!! ⭐ VIP最上位特典!! ⭐ ログインボーナス!! ⭐ 世界No.1!! ⭐⭐⭐</span></div>
+  <span class="fx" style="left:1%;top:150px">🧚</span><span class="fx" style="right:1%;top:170px;--d:2.4s">👸</span><span class="fx r" style="left:6%;top:30%">💎</span><span class="fx r" style="right:5%;top:34%;--d:5s">💎</span><span class="fx" style="left:0;top:46%;--d:2.7s">🏰</span><span class="fx" style="right:0;top:50%;--d:3.3s">🚀</span><span class="fx r" style="left:3%;top:62%;--d:7s">🌈</span><span class="fx" style="right:3%;top:66%">👼</span><span class="fx" style="left:1%;top:78%;--d:2.2s">🐲</span><span class="fx r" style="right:2%;top:82%;--d:4s">🎰</span><span class="fx" style="left:42%;top:12%;--d:2.5s">🔱</span><span class="fx r" style="left:2%;top:92%;--d:5s">🍀</span><span class="fx" style="right:1%;top:94%;--d:2.9s">🧧</span>
+  <div class="top">
+    <div class="burst dg">期間<br>限定!</div>
+    <div class="vip plate"><b class="dg red" style="background:none;border:0;outline:0;box-shadow:none;color:#5a0000;text-shadow:none">VIP</b>最上位特典<br>開催中!!<br><span style="color:#d90429">総額100億円相当</span></div>
+  </div>
+  <span class="crown">👑</span>
+  <h1><span class="a dg gold">史上最大の</span><span class="b dg rb">超絶大祭典!!</span></h1>
+  <div class="sub red">今、すべての奇跡がここに──</div>
+  <div class="eng dg gold">LUCKY DRAGON 金運龍 SLOT</div>
+  <div class="tk red b2"><span>🔥 限定ガチャ開催中!! 🔥 やばい!! 最高!! 神イベント☆ 🔥 ありがとう1億人突破!! 🔥 今すぐ参加!! 🔥 超絶スペシャルイベント!! 🔥 全世界同時開催!! 🔥</span></div>
+  <div class="stickers">
+    <div class="st red hue">⏰ 終了まで<b class="dg" id="cd">02:59:59</b>今だけ!!</div>
+    <div class="st plate">👥 今プレイ中!!<b class="dg red" style="background:none;border:0;outline:0;box-shadow:none;color:#d90429;text-shadow:none" id="onl">123,456,789</b>人</div>
+    <div class="st red">NEW!! 🎰<b class="dg">SSR確定</b>チケット配布中</div>
+  </div>
+
+  <div class="mid">
+    <div class="checks">
+      <div class="plate">✅ リセマラ不要!!</div><div class="plate">✅ 豪華報酬満載!</div><div class="plate">✅ 期間限定イベント!!</div><div class="plate">✅ 超豪華ログイン特典!!</div><div class="plate">✅ 初心者も安心!!</div>
+    </div>
+    <div class="deco" style="left:-8px;top:-10px">🦁<small>👑</small></div>
+    <div class="deco" style="right:-8px;top:-10px;animation-delay:.6s">🐯<small>👑</small></div>
+    <div class="love" style="left:36%;top:-22px;font-size:20px">夢を、もう一度!! ♡</div>
+    <div class="love" style="right:6%;bottom:-16px;transform:rotate(6deg)">今こそ最強に!! ♡</div>
+    <div class="machine" id="machine">
+      <i class="wing l"></i><i class="wing r"></i>
+      <div class="lamps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="jp"><small>👑 JACKPOT 大当たり 👑</small><b class="dg rb" id="jp">0</b></div>
+      <div class="reels"><div class="reel" id="r0"></div><div class="reel" id="r1"></div><div class="reel" id="r2"></div><i class="line"></i></div>
+      <div class="msg dg" id="msg">今すぐ参加!!</div>
+      <div class="hud"><div class="box"><small>COINS コイン</small><b id="coins">1000</b></div><div class="box"><small>LAST WIN</small><b id="last">0</b></div></div>
+      <div class="bets" id="bets"></div>
+      <button class="join red dg" id="spin">今すぐ参加!!▶</button>
+      <div class="gauge">🍀 ラッキーゲージ MAX = 次は必ず当たり!<i><b id="gauge"></b></i></div>
+      <div class="tools"><button id="auto">オート x10</button><button id="music">🎵 BGM: off</button><button id="sfx">🔊 SE: on</button><button id="g100" class="red dg">🎁 100連無料!!</button><button id="wh" class="plate dg">🎡 ラッキーホイール</button></div>
+    </div>
+  </div>
+
+  <div class="stickers">
+    <div class="st plate"><b class="dg red" style="background:none;border:0;outline:0;box-shadow:none;color:#d90429;text-shadow:none">★6</b>最高レア登場!!</div>
+    <div class="st red">全世界<b class="dg">1億人突破!!</b>ありがとうの感謝を込めて──</div>
+  </div>
+  <div class="hundred dg rb">最大100連無料!!</div>
+  <div class="tk plate"><span>💎 初回ログインで 1000コイン 💎 毎日 +500コイン 💎 ガチャ天井なし 💎 ランキング報酬 豪華!! 💎 ギルド大歓迎!! 💎</span></div>
+  <div class="stickers"><div class="st plate hue">世界No.1<b class="dg">🏆</b>人気スロット</div><div class="st red">VIP<b class="dg">超豪華</b>特典プレゼント!!</div><div class="st plate">全世界で<b class="dg">大絶賛!!</b>★★★★★</div><div class="st red hue">リセマラ<b class="dg">不要!!</b>初心者も安心</div></div>
+
+  <div class="mascots">
+    <div class="mc"><span class="e">🤖</span><div class="bub" id="bot">天上の美、ここに降臨──</div></div>
+    <div class="mc"><div class="bub">激推し!!</div><span class="e">🐧</span></div>
+  </div>
+
+  <div class="nav" id="nav">
+    <button data-k="event"><span>👑</span>イベント</button><button data-k="gift"><span>🎁</span>プレゼント</button><button data-k="rank"><span>🏆</span>ランキング</button><button data-k="shop"><span>💎</span>ショップ</button><button data-k="quest"><span>⚔️</span>クエスト</button><button data-k="guild"><span>🛡️</span>ギルド</button>
+  </div>
+  <div class="seals"><div>世界<br>No.1<br>🌏</div><div>全世界<br>大絶賛!!</div><div>安心<br>安全</div><div>お金<br>不要!!<br>💎</div></div>
+</div>
+
+<div class="tk red b2" style="margin:0"><span>🎉 最強伝説 〜今、ここに誕生〜 🎉 The Greatest Event in Human History 🎉 100連無料!! 🎉 SSR降臨!! 🎉</span></div>
+<div class="ssr" id="ssr"><div class="ssrt dg rb">SSR降臨!!</div><div class="ssrs dg gold" id="ssrs"></div></div>
+<div class="modal" id="gm"><div class="card" style="width:min(520px,100%)"><h3 class="dg gold">🎁 100連 結果</h3><div id="gs" style="text-align:center"></div><div class="gg" id="gg"></div><button class="red dg" id="gx">閉じる</button></div></div>
+<div class="modal" id="wm"><div class="card"><h3 class="dg gold">🎡 ラッキーホイール</h3><div class="ptr">▼</div><div class="wheel" id="wheel"></div><div id="wr" style="text-align:center;min-height:24px;margin-bottom:6px"></div><button class="red dg" id="ws">回す!!</button><button class="plate dg" id="wc">閉じる</button></div></div>
+<button class="lion" id="lion">🦁<small id="lc">TAP!!</small></button>
+<div class="toasts" id="toasts"></div>
+<div class="modal" id="modal"><div class="card"><h3 class="dg gold" id="mt"></h3><ul id="ml"></ul><button class="plate" id="mb"></button><button class="red" id="mx">閉じる</button></div></div>
+
+<script>
+(function(){
+var SYM=[["🐉",50,2],["💎",30,3],["🧧",20,4],["🏮",12,6],["🪙",8,8],["🐯",5,10],["🦁",5,10],["🎋",3,12]];
+var coins=1000,jp=88888,bet=10,gauge=0,busy=false,autoLeft=0,sfxOn=true,musicOn=false,ctx=null,mt=null,spins=0,x2=0,bigWins=0;
+var $=function(i){return document.getElementById(i)};
+var reels=[0,1,2].map(function(i){return $("r"+i)});
+var bots=["やばい!! 最高!!","龍が来るぞ!!","もう一回!!","惜しい!!","ゲージを溜めろ!","神イベント☆"];
+var tw=$("twk");for(var i=0;i<90;i++){var s=document.createElement("i");s.textContent=["✨","💎","⭐","✦"][i%4];s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.fontSize=(28+Math.random()*52)+"px";s.style.animationDelay=Math.random()*2+"s";tw.appendChild(s)}
+
+function pick(){var t=SYM.reduce(function(a,s){return a+s[2]},0),r=Math.random()*t;for(var i=0;i<SYM.length;i++){r-=SYM[i][2];if(r<=0)return SYM[i]}return SYM[7]}
+function rnd(){return SYM[Math.floor(Math.random()*SYM.length)][0]}
+function show(i,a,b,c){reels[i].innerHTML="<div>"+a+"</div><div>"+b+"</div><div>"+c+"</div>"}
+function ui(){$("coins").textContent=coins.toLocaleString();$("jp").textContent=jp.toLocaleString();$("gauge").style.width=gauge+"%"}
+function say(t){$("bot").textContent=t}
+
+function ac(){if(!ctx){try{ctx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ctx&&ctx.state==="suspended")ctx.resume();return ctx}
+function tone(f,d,type,v,delay,bg){if(!sfxOn&&!bg)return;var c=ac();if(!c)return;var t=c.currentTime+(delay||0),o=c.createOscillator(),g=c.createGain();o.type=type||"sine";o.frequency.value=f;g.gain.setValueAtTime(v||.15,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+d)}
+var P=[261.6,293.7,329.6,392,440,523.3,587.3,659.3,784,880];
+function sTick(){tone(300+Math.random()*200,.05,"square",.05)}
+function sStop(){tone(180,.12,"triangle",.25);tone(90,.15,"sine",.25)}
+function sWin(b){for(var i=0;i<(b?10:5);i++)tone(P[i%10]*(b?2:1),.25,"triangle",.2,i*.09)}
+function sCoin(){for(var i=0;i<6;i++)tone(1400+i*120,.1,"square",.07,i*.07)}
+function sLose(){tone(200,.25,"sawtooth",.08);tone(150,.3,"sawtooth",.08,.15)}
+function music(){if(mt)return;var st=0,m=[0,2,4,2,5,4,2,0,3,4,6,4,2,3,1,0];mt=setInterval(function(){var n=m[st%16];tone(P[n],.35,"triangle",.07,0,true);if(st%4===0)tone(P[n]/2,.5,"sine",.08,0,true);st++},260)}
+function rain(n){for(var i=0;i<n;i++){var e=document.createElement("div");e.className="coin";e.textContent=["🪙","💎","🧧","✨"][i%4];e.style.left=Math.random()*100+"vw";e.style.animationDuration=(1.5+Math.random()*2)+"s";e.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(e);setTimeout(function(x){x.remove()},4500,e)}}
+function flash(){var m=document.querySelector(".mid");m.classList.remove("flash");void m.offsetWidth;m.classList.add("flash")}
+
+function spin(){
+  if(busy)return;
+  if(coins<bet){$("msg").textContent="コイン不足! 🎁プレゼントへ";autoLeft=0;return}
+  busy=true;$("spin").disabled=true;ac();spins++;
+  coins-=bet;jp+=Math.round(bet*.5);gauge=Math.min(100,gauge+10);ui();$("msg").textContent="...";
+  var forced=gauge>=100,res;
+  if(forced){var s=pick();res=[s,s,s]}else{res=[pick(),pick(),pick()];if(Math.random()<.12)res[1]=res[0]}
+  var iv=setInterval(function(){reels.forEach(function(r,i){if(r.classList.contains("go"))show(i,rnd(),rnd(),rnd())});sTick()},110);
+  reels.forEach(function(r){r.classList.remove("win");r.classList.add("go")});
+  reels.forEach(function(r,i){setTimeout(function(){r.classList.remove("go");show(i,rnd(),res[i][0],rnd());sStop();if(i===2){clearInterval(iv);settle(res)}},700+i*450)});
+}
+function settle(res){
+  var w=0,msg="残念… もう一回!!";
+  if(res[0][0]===res[1][0]&&res[1][0]===res[2][0]){
+    w=bet*res[0][1];msg="🎉 "+res[0][0]+res[0][0]+res[0][0]+" 大当たり x"+res[0][1]+"!!";bigWins++;
+    if(res[0][0]==="🐉"){w+=jp;jp=88888;msg="🐉 超絶ジャックポット!! 🐉"}
+    reels.forEach(function(r){r.classList.add("win")});sWin(true);sCoin();rain(40);flash();gauge=0;say("SSR降臨!!");showSSR(msg)
+  }else if(res[0][0]===res[1][0]||res[1][0]===res[2][0]){w=bet*2;msg="✨ ペア! +"+(w*(x2>0?2:1));sWin(false);rain(10);say("ナイス!!")}
+  else{sLose();say(bots[Math.floor(Math.random()*bots.length)])}
+  if(w&&x2>0)w*=2;if(x2>0)x2--;
+  coins+=w;$("last").textContent=w.toLocaleString();$("msg").textContent=msg;ui();busy=false;$("spin").disabled=false;
+  if(autoLeft>0){autoLeft--;$("auto").textContent=autoLeft>0?"停止 ("+autoLeft+")":"オート x10";if(autoLeft>0)setTimeout(spin,700)}
+}
+
+[10,50,100,500].forEach(function(b){var x=document.createElement("button");x.textContent="BET "+b;if(b===bet)x.className="on";x.onclick=function(){bet=b;[].forEach.call($("bets").children,function(c){c.className=""});x.className="on";tone(800,.08,"square",.1)};$("bets").appendChild(x)});
+show(0,"🏮","🐉","🧧");show(1,"🪙","🐉","💎");show(2,"🎋","🐉","🏮");
+$("spin").onclick=spin;
+$("auto").onclick=function(){if(autoLeft>0){autoLeft=0;$("auto").textContent="オート x10";return}autoLeft=10;$("auto").textContent="停止 (10)";spin()};
+$("music").onclick=function(){musicOn=!musicOn;ac();if(musicOn)music();else{clearInterval(mt);mt=null}$("music").textContent="🎵 BGM: "+(musicOn?"on":"off")};
+$("sfx").onclick=function(){sfxOn=!sfxOn;$("sfx").textContent="🔊 SE: "+(sfxOn?"on":"off");if(sfxOn)tone(880,.1,"square",.1)};
+document.addEventListener("keydown",function(e){if(e.code==="Space"&&e.target.tagName!=="BUTTON"&&!$("modal").classList.contains("on")){e.preventDefault();spin()}});
+setInterval(function(){jp+=Math.floor(Math.random()*7)+1;$("jp").textContent=jp.toLocaleString()},900);
+$("wall").textContent=("💎👑🎰🐉💰🧧🦁🐯✨🌈⭐🏆 ").repeat(120);
+var KJ="金運龍福大当祭神無料最強伝説世界夢勝財富光宝華幸吉祥全史上絶超人気天虹百連降臨あいうえおかきくけこさしすせそたちつてとなにぬねのアイウエオカキクケコサシスセソタチツテトナニヌネノ";
+for(var k=0;k<46;k++){var col=document.createElement("div"),len=10+Math.floor(Math.random()*16),tx="";for(var j=0;j<len;j++)tx+=KJ.charAt(Math.floor(Math.random()*KJ.length));col.className="kr";col.textContent=tx;col.style.cssText="left:"+(k*2.2+Math.random()*1.5)+"vw;font-size:"+(16+Math.random()*26)+"px;color:hsl("+Math.floor(Math.random()*360)+",100%,65%);--d:"+(7+Math.random()*9)+"s;animation-delay:-"+Math.random()*12+"s";document.body.appendChild(col)}
+$("wall2").textContent=("金運龍 大当たり 超絶大祭典 史上最大 最強伝説 世界一 無料 福 運 勝 財 富 夢 神 降臨 ").repeat(80);
+for(var q=0;q<28;q++){var bk=document.createElement("div"),sz=8+Math.random()*24;bk.className="bk";bk.style.cssText="width:"+sz+"vmin;height:"+sz+"vmin;left:"+Math.random()*100+"vw;top:"+Math.random()*100+"vh;background:radial-gradient(circle,hsla("+Math.floor(Math.random()*360)+",100%,60%,.7),transparent 70%);--d:"+(6+Math.random()*10)+"s;animation-delay:-"+Math.random()*10+"s";document.body.appendChild(bk)}
+
+/* nav popups */
+var act=null;
+function open(t,rows,btn,fn){$("mt").textContent=t;$("ml").innerHTML=rows.map(function(r){return"<li><span>"+r[0]+"</span><span>"+r[1]+"</span></li>"}).join("");var b=$("mb");b.style.display=btn?"block":"none";b.textContent=btn||"";act=fn;$("modal").classList.add("on")}
+$("mb").onclick=function(){if(act)act();$("modal").classList.remove("on")};
+$("mx").onclick=function(){$("modal").classList.remove("on")};
+var N={
+event:function(){open("👑 イベント",[["2倍チャンス","次の5回の配当が2倍!"],["残り",x2+"回"]],"2倍チャンス発動!!",function(){x2=5;sWin(false);say("配当2倍!!")})},
+gift:function(){open("🎁 プレゼント",[["ログインボーナス","+500コイン"],["お金は使いません","遊び専用"]],"受け取る!!",function(){coins+=500;ui();sCoin();rain(14);$("msg").textContent="🎁 +500コイン!!"})},
+rank:function(){var me=Math.max(1,Math.round(100000/(coins+1)));open("🏆 ランキング",[["1位 🐉 ドラゴン王","9,999,999"],["2位 🐯 白虎","4,321,000"],["3位 🦁 ライオン","2,000,000"],["あなた (#"+me+")",coins.toLocaleString()]])},
+shop:function(){open("💎 ショップ",[["ラッキーチャーム","200コイン"],["効果","ゲージ +50%"]],"購入する",function(){if(coins>=200){coins-=200;gauge=Math.min(100,gauge+50);ui();tone(1200,.15,"square",.1);say("ゲージUP!!")}else say("コイン不足!")})},
+quest:function(){open("⚔️ クエスト",[["10回回す",Math.min(spins,10)+"/10 "+(spins>=10?"✅":"")],["大当たりを出す",Math.min(bigWins,1)+"/1 "+(bigWins>=1?"✅":"")],["BET 500で回す","挑戦中"]])},
+guild:function(){var m=["龍が出た!!","100連いくぞ!","次は君の番だ!","ゲージMAX来た☆"];open("🛡️ ギルド",[["🤖 ロボ",m[Math.floor(Math.random()*4)]],["🐧 ペンギン","激推し!!"],["🦁 ししまる",m[Math.floor(Math.random()*4)]]])}
+};
+$("nav").onclick=function(e){var b=e.target.closest("button");if(b){ac();tone(700,.08,"square",.1);N[b.dataset.k]()}};
+var tk=$("toasts"),nm=["たろう","Mika","龍神","Gabe","ゆうき","LuckyPanda","Wang","さくら"],pr=["JACKPOT x50","SSR 当選","100連無料","大当たり x20"];
+function toast(){var d=document.createElement("div");d.className="red";d.textContent="🎉 "+nm[Math.floor(Math.random()*nm.length)]+" が "+pr[Math.floor(Math.random()*pr.length)]+" 獲得!!";tk.appendChild(d);setTimeout(function(){d.remove()},3800);while(tk.children.length>3)tk.removeChild(tk.firstChild)}
+setInterval(toast,2800);toast();
+var cd=10799;setInterval(function(){cd=cd>0?cd-1:10799;var h=Math.floor(cd/3600),m=Math.floor(cd%3600/60),s=cd%60;$("cd").textContent=[h,m,s].map(function(n){return String(n).padStart(2,"0")}).join(":")},1000);
+var on=123456789;setInterval(function(){on+=Math.floor(Math.random()*900)-300;$("onl").textContent=on.toLocaleString()},700);
+setInterval(function(){var e=document.createElement("div");e.className="coin";e.style.fontSize=(28+Math.random()*36)+"px";e.textContent=["✨","💎","⭐","🪙"][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+"vw";e.style.animationDuration=(4+Math.random()*3)+"s";document.body.appendChild(e);setTimeout(function(x){x.remove()},7500,e)},160);
+var stg=document.querySelector(".stage");for(var z=0;z<36;z++){var sr=document.createElement("b");sr.className="star";var ss=26+Math.random()*64;sr.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;width:"+ss+"px;height:"+ss+"px;animation-delay:-"+Math.random()*3+"s;animation-duration:"+(1.4+Math.random()*1.6)+"s";stg.appendChild(sr)}
+var PH=["期間限定!!","今だけ!!","SSR確定!!","天井なし!!","100連無料!!","超豪華!!","VIP特典!!","初心者安心!!","リセマラ不要!!","世界No.1!!","全世界大絶賛!!","神イベント☆","やばい!!最高!!","激推し!!","最強伝説!!","限定スキン!!","超レアアイテム!!","豪華報酬!!","永久特典!!","累計1億人突破!!","大感謝祭!!","全員プレゼント!!","今すぐ参加!!","無料ガチャ!!","特大ボーナス!!","金運MAX!!","当たり確率UP!!","限定100名!!","FREE!!","LEGENDARY!!","MUST PLAY!!","CLAIM NOW!!"];
+for(var y=0;y<130;y++){var pd=document.createElement("div");pd.className=(y%3?"red":"plate")+" dg"+(y%5==0?" hue":"");pd.textContent=PH[y%PH.length];pd.style.cssText="position:absolute;z-index:-1;pointer-events:none;left:"+Math.random()*85+"%;top:"+Math.random()*97+"%;padding:4px 12px;border-radius:10px;font-size:"+(16+Math.random()*30)+"px;white-space:nowrap;transform:rotate("+(Math.random()*30-15)+"deg);animation:fly "+(2+Math.random()*3)+"s ease-in-out infinite;animation-delay:-"+Math.random()*4+"s";stg.appendChild(pd)}
+var BE=["🤖","🐧","🦁","🐯","🐉","👑","💎","🧚","👸","🎰"];
+for(var w=0;w<30;w++){var be=document.createElement("span");be.className="fx";be.textContent=BE[w%BE.length];be.style.cssText="font-size:"+(54+Math.random()*60)+"px;top:"+Math.random()*96+"%;--d:"+(2+Math.random()*3)+"s;"+(w%2?"right:":"left:")+(-3+Math.random()*7)+"%";stg.appendChild(be)}
+function shock(){wipe();var r=document.querySelector(".machine").getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;for(var i=0;i<4;i++)(function(i){setTimeout(function(){var d=document.createElement("div");d.className="shock";d.style.left=cx+"px";d.style.top=cy+"px";d.style.borderColor="hsl("+(i*80)+",100%,60%)";document.body.appendChild(d);setTimeout(function(){d.remove()},1500)},i*180)})(i)}
+function wipe(){var w=$("wipe");w.classList.remove("go");void w.offsetWidth;w.classList.add("go")}
+setInterval(wipe,5000);
+function showSSR(t){shock();var s=$("ssr");$("ssrs").textContent=t;s.classList.remove("on");void s.offsetWidth;s.classList.add("on");setTimeout(function(){s.classList.remove("on")},3300)}
+$("g100").onclick=function(){ac();var won=0,sc=0,pr=0,html="";for(var i=0;i<100;i++){var r=[pick(),pick(),pick()];if(Math.random()<.12)r[1]=r[0];var w=0,c="";if(r[0][0]===r[1][0]&&r[1][0]===r[2][0]){w=bet*r[0][1];c="s";sc++}else if(r[0][0]===r[1][0]||r[1][0]===r[2][0]){w=bet*2;c="w";pr++}won+=w;html+='<div class="'+c+'">'+r[0][0]+r[1][0]+r[2][0]+'</div>'}coins+=won;ui();$("gg").innerHTML=html;$("gs").textContent="SSR "+sc+"回 / ペア "+pr+"回 / 獲得 +"+won.toLocaleString();$("gm").classList.add("on");sWin(sc>0);sCoin();rain(30);if(sc>0)showSSR("100連 SSR x"+sc+"!!")};
+$("gx").onclick=function(){$("gm").classList.remove("on")};
+var WP=[["+50",50],["+500",500],["2倍x5","x"],["+1000",1000],["+250",250],["ゲージMAX","g"],["+2000",2000],["+100",100]],wrot=0,wspin=false;
+WP.forEach(function(p,i){var s=document.createElement("span");s.style.transform="rotate("+(i*45+22.5)+"deg)";s.innerHTML="<b>"+p[0]+"</b>";$("wheel").appendChild(s)});
+$("wh").onclick=function(){ac();$("wr").textContent="";$("wm").classList.add("on")};
+$("wc").onclick=function(){$("wm").classList.remove("on")};
+$("ws").onclick=function(){if(wspin)return;wspin=true;$("ws").disabled=true;var i=Math.floor(Math.random()*8),c=i*45+22.5;wrot+=360*5+(((360-c)-(wrot%360))+360)%360;$("wheel").style.transform="rotate("+wrot+"deg)";for(var t=0;t<16;t++)tone(300+t*40,.06,"square",.07,t*.25);setTimeout(function(){var p=WP[i];if(typeof p[1]==="number"){coins+=p[1]}else if(p[1]==="x"){x2=5}else{gauge=100}ui();$("wr").textContent="🎉 "+p[0]+" GET!!";sWin(true);sCoin();rain(30);wspin=false;$("ws").disabled=false},4200)};
+var lcn=0;$("lion").onclick=function(){ac();lcn++;coins+=5;ui();tone(600+(lcn%10)*80,.08,"square",.12);$("lc").textContent="x"+lcn;if(lcn%10===0){sCoin();rain(12);shock()}};
+setInterval(function(){$("machine").style.transform="translate("+(Math.random()*4-2)+"px,"+(Math.random()*4-2)+"px)"},160);
+var lt=0;document.addEventListener("pointermove",function(e){var n=Date.now();if(n-lt<40)return;lt=n;var s=document.createElement("span");s.className="tr";s.textContent=["✨","💎","⭐","💖"][Math.floor(Math.random()*4)];s.style.left=e.clientX+"px";s.style.top=e.clientY+"px";document.body.appendChild(s);setTimeout(function(){s.remove()},800)});
+(function(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;var c=$("fw"),g=c.getContext("2d"),W,H,ps=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);
+function burst(x,y){var h=Math.random()*360,n=110;for(var i=0;i<n;i++){var a=i/n*6.283,s=2+Math.random()*3.5;ps.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:h+Math.random()*60})}}
+function loop(){g.clearRect(0,0,W,H);g.globalCompositeOperation="lighter";ps=ps.filter(function(p){p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.04;p.l-=.011;if(p.l<=0)return false;g.fillStyle="hsla("+p.h+",100%,60%,"+p.l+")";g.beginPath();g.arc(p.x,p.y,7,0,6.283);g.fill();return true});setTimeout(loop,110)}
+setInterval(function(){burst(Math.random()*W,Math.random()*H*.7);burst(Math.random()*W,Math.random()*H*.7);burst(Math.random()*W,Math.random()*H*.7)},320);
+document.addEventListener("pointerdown",function(e){burst(e.clientX,e.clientY)});loop()})();
+ui();
+})();
+</script>
+</body>
+</html>

@@ -226,6 +226,25 @@ h1 .a{animation:gj 1.3s steps(1) infinite}
 @keyframes msh{0%,100%{box-shadow:0 0 60px 14px #ff2d6f,0 0 120px 30px #ffd23f}25%{box-shadow:0 0 60px 14px #ffee00,0 0 120px 30px #00e676}50%{box-shadow:0 0 60px 14px #00b0ff,0 0 120px 30px #b04dff}75%{box-shadow:0 0 60px 14px #b04dff,0 0 120px 30px #ff2d6f}}
 .fx.k{font-family:"Dela Gothic One","Zen Maru Gothic",serif;font-weight:400;font-size:clamp(40px,11vw,92px);color:transparent;-webkit-text-stroke:3px #5a1a00;background:linear-gradient(#fffbd0,#ffcf33 55%,#ff8c00);-webkit-background-clip:text;background-clip:text}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+html,body{max-width:100%;overflow-x:hidden}
+.stage{overflow-x:clip}
+@media(max-width:700px){
+.wall,.wall2,.rays2,.waves,.lattice,.glit,.tear,.scan{display:none}
+.blob{filter:none;opacity:.5}
+.rays{filter:none;-webkit-mask-image:none;mask-image:none;opacity:.5}
+.giant,.kj,.fx,.deco,.coin{filter:none}
+.gold,.rb{filter:drop-shadow(0 3px 0 #2a0d00)}
+h1 .b{animation:fl 2s steps(40) infinite}
+.plate::after,.red::after,.reel::after{display:none}
+.aura{box-shadow:inset 0 0 60px 20px #ff2d6f}
+}
+@media(max-width:600px){
+  .lion{width:68px;height:68px;font-size:36px;right:8px;bottom:14px}
+  .lion small{font-size:9px}
+  .stage{padding-bottom:84px}
+  .giant,.kj,.kr,.bk,.rings,.waves,.lattice,.rays2{display:none!important}
+  .deco,.fx{display:none!important}
+}
 </style>
 </head>
 <body>
@@ -318,11 +337,11 @@ h1 .a{animation:gj 1.3s steps(1) infinite}
 <script>
 (function(){
 var SYM=[["🐉",50,2],["💎",30,3],["🧧",20,4],["🏮",12,6],["🪙",8,8],["🐯",5,10],["🦁",5,10],["🎋",3,12]];
-var coins=1000,jp=88888,bet=10,gauge=0,busy=false,autoLeft=0,sfxOn=true,musicOn=false,ctx=null,mt=null,spins=0,x2=0,bigWins=0;
+var mob=matchMedia("(max-width:700px)").matches,coins=1000,jp=88888,bet=10,gauge=0,busy=false,autoLeft=0,sfxOn=true,musicOn=false,ctx=null,mt=null,spins=0,x2=0,bigWins=0;
 var $=function(i){return document.getElementById(i)};
 var reels=[0,1,2].map(function(i){return $("r"+i)});
 var bots=["やばい!! 最高!!","龍が来るぞ!!","もう一回!!","惜しい!!","ゲージを溜めろ!","神イベント☆"];
-var tw=$("twk");for(var i=0;i<90;i++){var s=document.createElement("i");s.textContent=["✨","💎","⭐","✦"][i%4];s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.fontSize=(28+Math.random()*52)+"px";s.style.animationDelay=Math.random()*2+"s";tw.appendChild(s)}
+var tw=$("twk");for(var i=0;i<(mob?40:90);i++){var s=document.createElement("i");s.textContent=["✨","💎","⭐","✦"][i%4];s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.fontSize=(28+Math.random()*52)+"px";s.style.animationDelay=Math.random()*2+"s";tw.appendChild(s)}
 
 function pick(){var t=SYM.reduce(function(a,s){return a+s[2]},0),r=Math.random()*t;for(var i=0;i<SYM.length;i++){r-=SYM[i][2];if(r<=0)return SYM[i]}return SYM[7]}
 function rnd(){return SYM[Math.floor(Math.random()*SYM.length)][0]}
@@ -376,9 +395,9 @@ document.addEventListener("keydown",function(e){if(e.code==="Space"&&e.target.ta
 setInterval(function(){jp+=Math.floor(Math.random()*7)+1;$("jp").textContent=jp.toLocaleString()},900);
 $("wall").textContent=("💎👑🎰🐉💰🧧🦁🐯✨🌈⭐🏆 ").repeat(120);
 var KJ="金運龍福大当祭神無料最強伝説世界夢勝財富光宝華幸吉祥全史上絶超人気天虹百連降臨あいうえおかきくけこさしすせそたちつてとなにぬねのアイウエオカキクケコサシスセソタチツテトナニヌネノ";
-for(var k=0;k<46;k++){var col=document.createElement("div"),len=10+Math.floor(Math.random()*16),tx="";for(var j=0;j<len;j++)tx+=KJ.charAt(Math.floor(Math.random()*KJ.length));col.className="kr";col.textContent=tx;col.style.cssText="left:"+(k*2.2+Math.random()*1.5)+"vw;font-size:"+(16+Math.random()*26)+"px;color:hsl("+Math.floor(Math.random()*360)+",100%,65%);--d:"+(7+Math.random()*9)+"s;animation-delay:-"+Math.random()*12+"s";document.body.appendChild(col)}
+for(var k=0;k<(mob?18:46);k++){var col=document.createElement("div"),len=10+Math.floor(Math.random()*16),tx="";for(var j=0;j<len;j++)tx+=KJ.charAt(Math.floor(Math.random()*KJ.length));col.className="kr";col.textContent=tx;col.style.cssText="left:"+(k*2.2+Math.random()*1.5)+"vw;font-size:"+(16+Math.random()*26)+"px;color:hsl("+Math.floor(Math.random()*360)+",100%,65%);--d:"+(7+Math.random()*9)+"s;animation-delay:-"+Math.random()*12+"s";document.body.appendChild(col)}
 $("wall2").textContent=("金運龍 大当たり 超絶大祭典 史上最大 最強伝説 世界一 無料 福 運 勝 財 富 夢 神 降臨 ").repeat(80);
-for(var q=0;q<28;q++){var bk=document.createElement("div"),sz=8+Math.random()*24;bk.className="bk";bk.style.cssText="width:"+sz+"vmin;height:"+sz+"vmin;left:"+Math.random()*100+"vw;top:"+Math.random()*100+"vh;background:radial-gradient(circle,hsla("+Math.floor(Math.random()*360)+",100%,60%,.7),transparent 70%);--d:"+(6+Math.random()*10)+"s;animation-delay:-"+Math.random()*10+"s";document.body.appendChild(bk)}
+for(var q=0;q<(mob?10:28);q++){var bk=document.createElement("div"),sz=8+Math.random()*24;bk.className="bk";bk.style.cssText="width:"+sz+"vmin;height:"+sz+"vmin;left:"+Math.random()*100+"vw;top:"+Math.random()*100+"vh;background:radial-gradient(circle,hsla("+Math.floor(Math.random()*360)+",100%,60%,.7),transparent 70%);--d:"+(6+Math.random()*10)+"s;animation-delay:-"+Math.random()*10+"s";document.body.appendChild(bk)}
 
 /* nav popups */
 var act=null;
@@ -400,11 +419,11 @@ setInterval(toast,2800);toast();
 var cd=10799;setInterval(function(){cd=cd>0?cd-1:10799;var h=Math.floor(cd/3600),m=Math.floor(cd%3600/60),s=cd%60;$("cd").textContent=[h,m,s].map(function(n){return String(n).padStart(2,"0")}).join(":")},1000);
 var on=123456789;setInterval(function(){on+=Math.floor(Math.random()*900)-300;$("onl").textContent=on.toLocaleString()},700);
 setInterval(function(){var e=document.createElement("div");e.className="coin";e.style.fontSize=(28+Math.random()*36)+"px";e.textContent=["✨","💎","⭐","🪙"][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+"vw";e.style.animationDuration=(4+Math.random()*3)+"s";document.body.appendChild(e);setTimeout(function(x){x.remove()},7500,e)},160);
-var stg=document.querySelector(".stage");for(var z=0;z<36;z++){var sr=document.createElement("b");sr.className="star";var ss=26+Math.random()*64;sr.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;width:"+ss+"px;height:"+ss+"px;animation-delay:-"+Math.random()*3+"s;animation-duration:"+(1.4+Math.random()*1.6)+"s";stg.appendChild(sr)}
+var stg=document.querySelector(".stage");for(var z=0;z<(mob?14:36);z++){var sr=document.createElement("b");sr.className="star";var ss=26+Math.random()*64;sr.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;width:"+ss+"px;height:"+ss+"px;animation-delay:-"+Math.random()*3+"s;animation-duration:"+(1.4+Math.random()*1.6)+"s";stg.appendChild(sr)}
 var PH=["期間限定!!","今だけ!!","SSR確定!!","天井なし!!","100連無料!!","超豪華!!","VIP特典!!","初心者安心!!","リセマラ不要!!","世界No.1!!","全世界大絶賛!!","神イベント☆","やばい!!最高!!","激推し!!","最強伝説!!","限定スキン!!","超レアアイテム!!","豪華報酬!!","永久特典!!","累計1億人突破!!","大感謝祭!!","全員プレゼント!!","今すぐ参加!!","無料ガチャ!!","特大ボーナス!!","金運MAX!!","当たり確率UP!!","限定100名!!","FREE!!","LEGENDARY!!","MUST PLAY!!","CLAIM NOW!!"];
-for(var y=0;y<130;y++){var pd=document.createElement("div");pd.className=(y%3?"red":"plate")+" dg"+(y%5==0?" hue":"");pd.textContent=PH[y%PH.length];pd.style.cssText="position:absolute;z-index:-1;pointer-events:none;left:"+Math.random()*85+"%;top:"+Math.random()*97+"%;padding:4px 12px;border-radius:10px;font-size:"+(16+Math.random()*30)+"px;white-space:nowrap;transform:rotate("+(Math.random()*30-15)+"deg);animation:fly "+(2+Math.random()*3)+"s ease-in-out infinite;animation-delay:-"+Math.random()*4+"s";stg.appendChild(pd)}
+for(var y=0;y<(mob?40:130);y++){var pd=document.createElement("div");pd.className=(y%3?"red":"plate")+" dg"+(y%5==0?" hue":"");pd.textContent=PH[y%PH.length];pd.style.cssText="position:absolute;z-index:-1;pointer-events:none;left:"+Math.random()*85+"%;top:"+Math.random()*97+"%;padding:4px 12px;border-radius:10px;font-size:"+(16+Math.random()*30)+"px;white-space:nowrap;transform:rotate("+(Math.random()*30-15)+"deg);animation:fly "+(2+Math.random()*3)+"s ease-in-out infinite;animation-delay:-"+Math.random()*4+"s";stg.appendChild(pd)}
 var BE=["🤖","🐧","🦁","🐯","🐉","👑","💎","🧚","👸","🎰"];
-for(var w=0;w<30;w++){var be=document.createElement("span");be.className="fx";be.textContent=BE[w%BE.length];be.style.cssText="font-size:"+(54+Math.random()*60)+"px;top:"+Math.random()*96+"%;--d:"+(2+Math.random()*3)+"s;"+(w%2?"right:":"left:")+(-3+Math.random()*7)+"%";stg.appendChild(be)}
+for(var w=0;w<(mob?10:30);w++){var be=document.createElement("span");be.className="fx";be.textContent=BE[w%BE.length];be.style.cssText="font-size:"+(54+Math.random()*60)+"px;top:"+Math.random()*96+"%;--d:"+(2+Math.random()*3)+"s;"+(w%2?"right:":"left:")+(-3+Math.random()*7)+"%";stg.appendChild(be)}
 function shock(){wipe();var r=document.querySelector(".machine").getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;for(var i=0;i<4;i++)(function(i){setTimeout(function(){var d=document.createElement("div");d.className="shock";d.style.left=cx+"px";d.style.top=cy+"px";d.style.borderColor="hsl("+(i*80)+",100%,60%)";document.body.appendChild(d);setTimeout(function(){d.remove()},1500)},i*180)})(i)}
 function wipe(){var w=$("wipe");w.classList.remove("go");void w.offsetWidth;w.classList.add("go")}
 setInterval(wipe,5000);
@@ -421,7 +440,7 @@ setInterval(function(){$("machine").style.transform="translate("+(Math.random()*
 var lt=0;document.addEventListener("pointermove",function(e){var n=Date.now();if(n-lt<40)return;lt=n;var s=document.createElement("span");s.className="tr";s.textContent=["✨","💎","⭐","💖"][Math.floor(Math.random()*4)];s.style.left=e.clientX+"px";s.style.top=e.clientY+"px";document.body.appendChild(s);setTimeout(function(){s.remove()},800)});
 (function(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;var c=$("fw"),g=c.getContext("2d"),W,H,ps=[];
 function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);
-function burst(x,y){var h=Math.random()*360,n=110;for(var i=0;i<n;i++){var a=i/n*6.283,s=2+Math.random()*3.5;ps.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:h+Math.random()*60})}}
+function burst(x,y){var h=Math.random()*360,n=mob?50:110;for(var i=0;i<n;i++){var a=i/n*6.283,s=2+Math.random()*3.5;ps.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:h+Math.random()*60})}}
 function loop(){g.clearRect(0,0,W,H);g.globalCompositeOperation="lighter";ps=ps.filter(function(p){p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.04;p.l-=.011;if(p.l<=0)return false;g.fillStyle="hsla("+p.h+",100%,60%,"+p.l+")";g.beginPath();g.arc(p.x,p.y,7,0,6.283);g.fill();return true});setTimeout(loop,110)}
 setInterval(function(){burst(Math.random()*W,Math.random()*H*.7);burst(Math.random()*W,Math.random()*H*.7);burst(Math.random()*W,Math.random()*H*.7)},320);
 document.addEventListener("pointerdown",function(e){burst(e.clientX,e.clientY)});loop()})();

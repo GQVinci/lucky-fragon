@@ -413,7 +413,7 @@ quest:function(){open("⚔️ クエスト",[["10回回す",Math.min(spins,10)+"
 guild:function(){var m=["龍が出た!!","100連いくぞ!","次は君の番だ!","ゲージMAX来た☆"];open("🛡️ ギルド",[["🤖 ロボ",m[Math.floor(Math.random()*4)]],["🐧 ペンギン","激推し!!"],["🦁 ししまる",m[Math.floor(Math.random()*4)]]])}
 };
 $("nav").onclick=function(e){var b=e.target.closest("button");if(b){ac();tone(700,.08,"square",.1);N[b.dataset.k]()}};
-var tk=$("toasts"),nm=["たろう","Mika","龍神","Gabe","ゆうき","LuckyPanda","Wang","さくら"],pr=["JACKPOT x50","SSR 当選","100連無料","大当たり x20"];
+var tk=$("toasts"),nm=["たろう","Mika","龍神","CHUD","ゆうき","LuckyPanda","Wang","NI993R"],pr=["JACKPOT x50","SSR 当選","100連無料","大当たり x20"];
 function toast(){var d=document.createElement("div");d.className="red";d.textContent="🎉 "+nm[Math.floor(Math.random()*nm.length)]+" が "+pr[Math.floor(Math.random()*pr.length)]+" 獲得!!";tk.appendChild(d);setTimeout(function(){d.remove()},3800);while(tk.children.length>3)tk.removeChild(tk.firstChild)}
 setInterval(toast,2800);toast();
 var cd=10799;setInterval(function(){cd=cd>0?cd-1:10799;var h=Math.floor(cd/3600),m=Math.floor(cd%3600/60),s=cd%60;$("cd").textContent=[h,m,s].map(function(n){return String(n).padStart(2,"0")}).join(":")},1000);
